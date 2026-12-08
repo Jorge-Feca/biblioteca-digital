@@ -3,29 +3,49 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="CSS/estilo.css">
     <title>Biblioteca Digital</title>
 </head>
 <body>
-    <header>
-        <h1>Biblioteca Digital Huambo</h1>
+     <!--construção da barra lateral, 
+        ela cria uma barra lateral fixa no lado esquerdo da página, 
+        que contém o logotipo da biblioteca e links de navegação para d
+        iferentes seções do site.-->
+    <aside class="sidebar"> 
+        <div class="logo"> 
+        <img class="logo" src="imagens/logo.png">
+        <h1 class="logo">Biblioteca Digital Huambo</h1>
+        </div>
+        
+        <hr>
+
         <nav aria-label="Navegação principal">
-            <ul>
-                <li><a href="#inicio">Início</a></li>
-                <li><a href="#catalogo">Catálogo</a></li>
-                <li><a href="#sobre">Sobre</a></li>
-            </ul>
-        </nav>
-    </header>
-    <main id="inicio">
+                <a href="#inicio" class="active">
+                <span><img class="icone" src="imagens/home.png"></span>Início</a>
+
+                <a href="#catalogo">
+                <span><img class="icone" src="imagens/book1.png"></span>Catálogo</a>
+
+                <a href="#sobre">
+                <span><img class="icone" src="imagens/about.png"></span>Sobre</a>
+                <a href="entrar.html">
+                <span><img class="login-button" src="imagens/user.png"></span>Conta</a>
+                </nav>
+    </aside>
+    <div class="page-container">
+    <header  id="inicio">
         <h2>Bem-vindo à Biblioteca Digital</h2>
         <p>Explore os recursos disponíveis na nossa biblioteca.</p>
+    </header>
+        <main>
         <section id="catalogo">
-            <h2>Livros disponíveis</h2>
-            <p>Os livros da biblioteca serão apresentados aqui.</p>
-        </section>
+        <div id="lista-livros" class="grade-livros">
+
     </main>
     <footer>
         <p>Biblioteca Digital Huambo</p>
     </footer>
+    </div>
+     <script src="JS/livros.js"></script>
 </body>
 </html>
