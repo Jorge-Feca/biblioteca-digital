@@ -7,45 +7,52 @@
     <title>Biblioteca Digital</title>
 </head>
 <body>
-     <!--construção da barra lateral, 
-        ela cria uma barra lateral fixa no lado esquerdo da página, 
-        que contém o logotipo da biblioteca e links de navegação para d
-        iferentes seções do site.-->
-    <aside class="sidebar"> 
-        <div class="logo"> 
-        <img class="logo" src="imagens/logo.png">
-        <h1 class="logo">Biblioteca Digital Huambo</h1>
+    <!-- Construção da barra lateral: cria uma barra lateral fixa no lado esquerdo da página,
+         com o logótipo da biblioteca e ligações de navegação para diferentes secções do site. -->
+    <aside class="sidebar">
+        <div class="logo">
+            <img class="logo" src="imagens/logo.png" alt="Logótipo da Biblioteca Digital Huambo">
+            <h1 class="logo">Biblioteca Digital Huambo</h1>
         </div>
-        
+
         <hr>
 
         <nav aria-label="Navegação principal">
-                <a href="#inicio" class="active">
-                <span><img class="icone" src="imagens/home.png"></span>Início</a>
-
-                <a href="#catalogo">
-                <span><img class="icone" src="imagens/book1.png"></span>Catálogo</a>
-
-                <a href="#sobre">
-                <span><img class="icone" src="imagens/about.png"></span>Sobre</a>
-                <a href="entrar.html">
-                <span><img class="login-button" src="imagens/user.png"></span>Conta</a>
-                </nav>
+            <a href="#inicio" class="active">
+                <span><img class="icone" src="imagens/home.png" alt=""></span>Início
+            </a>
+            <a href="#catalogo">
+                <span><img class="icone" src="imagens/book1.png" alt=""></span>Catálogo
+            </a>
+            <a href="#sobre">
+                <span><img class="icone" src="imagens/about.png" alt=""></span>Sobre
+            </a>
+            <a href="entrar.html">
+                <span><img class="login-button" src="imagens/user.png" alt=""></span>Conta
+            </a>
+        </nav>
     </aside>
-    <div class="page-container">
-    <header  id="inicio">
-        <h2>Bem-vindo à Biblioteca Digital</h2>
-        <p>Explore os recursos disponíveis na nossa biblioteca.</p>
-    </header>
-        <main>
-        <section id="catalogo">
-        <div id="lista-livros" class="grade-livros">
 
-    </main>
-    <footer>
-        <p>Biblioteca Digital Huambo</p>
-    </footer>
+    <div class="page-container">
+        <header id="inicio">
+            <h2>Bem-vindo à Biblioteca Digital</h2>
+            <p>Explore os recursos disponíveis na nossa biblioteca.</p>
+        </header>
+
+        <main>
+            <section id="catalogo">
+                <div id="lista-livros" class="grade-livros">
+                    <!-- Os livros são carregados dinamicamente via JavaScript -->
+                </div>
+            </section>
+        </main>
+
+        <footer>
+            <p>Biblioteca Digital Huambo</p>
+        </footer>
     </div>
-     <script src="JS/script.js"></script>
-        </body>
+
+    <script src="JS/livros.js"></script>
+    <script src="JS/script.js"></script>
+</body>
 </html>
