@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="CSS/estilo.css">
+    <title>Catálogo - Biblioteca Digital</title>
+</head>
+<body>
+    <input type="checkbox" id="menu-recolher" class="menu-check">
+    <aside class="sidebar">
+        <label for="menu-recolher" class="menu-botao" title="Recolher ou abrir o menu">&#9776;</label>
+        <div class="logo">
+        <img class="logo" src="imagens/logo.png">
+        <h1 class="logo">Biblioteca Digital Huambo</h1>
+        </div>
+
+        <hr>
+
+        <nav aria-label="Navegação principal">
+                <a href="index.html">
+                <span><img class="icone" src="imagens/home.png"></span>Início</a>
+                <a href="catalogo.html" class="active">
+                <span><img class="icone" src="imagens/book1.png"></span>Catálogo</a>
+                <a href="sobre.html">
+                <span><img class="icone" src="imagens/about.png"></span>Sobre</a>
+                <a href="entrar.html">
+                <span><img class="login-button" src="imagens/user.png"></span>Conta</a>
+        </nav>
+    </aside>
+    <div class="page-container">
+    <header id="inicio">
+        <h2>Catálogo</h2>
+        <p>Pesquise e filtre as obras da nossa biblioteca.</p>
+    </header>
+    <main>
+        <section id="catalogo">
+
+        <!-- Barra de pesquisa (só HTML): o datalist sugere os títulos enquanto se digita -->
+        <form class="pesquisa" role="search">
+            <input type="search" name="q" list="titulos" placeholder="Pesquisar livro pelo título..." aria-label="Pesquisar livro">
+        </form>
+        <datalist id="titulos"></datalist>
+
+        <!-- Botões de rádio escondidos: só um fica marcado de cada vez.
+             O CSS lê qual está marcado e esconde os livros que não servem. -->
+        <input type="radio" name="filtro" id="f-todos" class="filtro" checked>
+        <input type="radio" name="filtro" id="f-fantasia" class="filtro">
+        <input type="radio" name="filtro" id="f-classicos" class="filtro">
+        <input type="radio" name="filtro" id="f-ficcao" class="filtro">
+        <input type="radio" name="filtro" id="f-enciclopedia" class="filtro">
+        <input type="radio" name="filtro" id="f-disponiveis" class="filtro">
+        <input type="radio" name="filtro" id="f-linguagem" class="filtro">
+        <input type="radio" name="filtro" id="f-ciencia" class="filtro">
+        <input type="radio" name="filtro" id="f-romance" class="filtro">
+        <input type="radio" name="filtro" id="f-religiao" class="filtro">
+        <input type="radio" name="filtro" id="f-biografia" class="filtro">
+        <input type="radio" name="filtro" id="f-terror" class="filtro">
+
+        <!-- As pílulas são labels ligadas aos rádios pelo for="..." -->
+        <div class="pilulas">
+            <label class="livro-categoria" for="f-todos">Todos</label>
+            <label class="livro-categoria" for="f-fantasia">Fantasia</label>
+            <label class="livro-categoria" for="f-classicos">Clássicos</label>
+            <label class="livro-categoria" for="f-ficcao">Ficção científica</label>
+            <label class="livro-categoria" for="f-enciclopedia">Enciclopédia</label>
+            <label class="livro-categoria" for="f-disponiveis">Disponíveis</label>
+            <label class="livro-categoria" for="f-linguagem">Linguagem</label>
+            <label class="livro-categoria" for="f-ciencia">Ciência</label>
+            <label class="livro-categoria" for="f-romance">Romance</label>
+            <label class="livro-categoria" for="f-religiao">Religião</label>
+            <label class="livro-categoria" for="f-biografia">Biografia</label>
+            <label class="livro-categoria" for="f-terror">Terror</label>
+        </div>
+
+        <div id="lista-livros" class="grade-livros">
+        </div>
+        </section>
+    </main>
+    <footer>
+        <p>Biblioteca Digital Huambo</p>
+    </footer>
+    </div>
+    <script src="JS/livros.js"></script>
+</body>
+</html>
