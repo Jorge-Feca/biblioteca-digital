@@ -91,10 +91,24 @@ hr{
 
 /* Menu lateral do catálogo, com fundo em degradê vertical (180deg).
    O box-sizing: border-box faz o padding ficar dentro da largura
-   total, em vez de aumentar a caixa. */
+   total, em vez de aumentar a caixa.
+   Para a barra acompanhar a rolagem da página:
+   - position: sticky + top: 0 grudam a barra no topo da tela
+     quando a página desce;
+   - align-self: flex-start impede o body (flex) de esticar a barra
+     até o fim da página; sem isso ela não teria por onde "andar";
+   - height: 100vh (e 100dvh, que no celular desconta a barra do
+     navegador) dá a ela a altura da tela;
+   - overflow-y: auto cria uma rolagem própria se o menu for maior
+     que a tela (celular deitado, por exemplo). */
 .sidebar{
     width: auto;
-    height: auto;
+    height: 100vh;
+    height: 100dvh;
+    position: sticky;
+    top: 0;
+    align-self: flex-start;
+    overflow-y: auto;
     background: linear-gradient(180deg, #15538e 10%, #0c3968 64%, #082849 100%);
     color: #f3f6fb;
     padding: 20px;
