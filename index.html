@@ -3,29 +3,46 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="CSS/estilo.css">
     <title>Biblioteca Digital</title>
 </head>
 <body>
-    <header>
-        <h1>Biblioteca Digital Huambo</h1>
+    <input type="checkbox" id="menu-recolher" class="menu-check">
+    <aside class="sidebar">
+        <label for="menu-recolher" class="menu-botao" title="Recolher ou abrir o menu">&#9776;</label>
+        <div class="logo">
+        <img class="logo" src="imagens/logo.png">
+        <h1 class="logo">Biblioteca Digital Huambo</h1>
+        </div>
+
+        <hr>
+
         <nav aria-label="Navegação principal">
-            <ul>
-                <li><a href="#inicio">Início</a></li>
-                <li><a href="#catalogo">Catálogo</a></li>
-                <li><a href="#sobre">Sobre</a></li>
-            </ul>
+                <a href="index.html" class="active">
+                <span><img class="icone" src="imagens/home.png"></span>Início</a>
+                <a href="catalogo.html">
+                <span><img class="icone" src="imagens/book1.png"></span>Catálogo</a>
+                <a href="sobre.html">
+                <span><img class="icone" src="imagens/about.png"></span>Sobre</a>
+                <a href="entrar.html">
+                <span><img class="login-button" src="imagens/user.png"></span>Conta</a>
         </nav>
-    </header>
-    <main id="inicio">
+    </aside>
+    <div class="page-container">
+    <header  id="inicio">
         <h2>Bem-vindo à Biblioteca Digital</h2>
         <p>Explore os recursos disponíveis na nossa biblioteca.</p>
+    </header>
+        <main>
         <section id="catalogo">
-            <h2>Livros disponíveis</h2>
-            <p>Os livros da biblioteca serão apresentados aqui.</p>
+        <div id="lista-livros" class="grade-livros" data-limite="8">
+        </div>
         </section>
     </main>
     <footer>
         <p>Biblioteca Digital Huambo</p>
     </footer>
+    </div>
+     <script src="JS/livros.js"></script>
 </body>
 </html>
